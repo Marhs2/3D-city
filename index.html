@@ -64,6 +64,11 @@ details ul { padding: 0 0 12px; list-style: none; display: grid; gap: 10px; font
 @media (max-height: 560px) { h1 { font-size: clamp(3.5rem, 24vh, 8rem); } #title .face { gap: 14px; padding: 18px 28px 26px; } .row { flex-flow: row nowrap; align-items: flex-end; gap: 24px; } .row .go { width: auto; min-width: 210px; } .lead { font-size: 1rem; line-height: 1.5; } .keys { line-height: 1.45; } }
 @media (prefers-reduced-motion: reduce) { .shutter, .shutter:not(.up) { transition: none; } }
 </style>
+<!-- Vercel Web Analytics -->
+<script type="module">
+import { inject } from 'https://cdn.vercel-insights.com/v1/script.js';
+inject();
+</script>
 </head>
 <body>
 <canvas id="view" tabindex="-1" aria-label="폐허가 된 상가 거리의 1인칭 화면"></canvas>
