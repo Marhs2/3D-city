@@ -1,0 +1,222 @@
+{
+ "wall": [
+  {
+   "name": "concrete_layers_02",
+   "rough": 0.822,
+   "albedo": [
+    0.2074,
+    0.1966,
+    0.1769
+   ]
+  },
+  {
+   "name": "concrete_wall_006",
+   "rough": 0.771,
+   "albedo": [
+    0.1081,
+    0.0836,
+    0.062
+   ]
+  },
+  {
+   "name": "cracked_concrete_wall",
+   "rough": 0.47,
+   "albedo": [
+    0.5138,
+    0.4447,
+    0.3484
+   ]
+  },
+  {
+   "name": "damaged_plaster",
+   "rough": 0.907,
+   "albedo": [
+    0.3013,
+    0.2328,
+    0.1768
+   ]
+  },
+  {
+   "name": "worn_mossy_plasterwall",
+   "rough": 0.854,
+   "albedo": [
+    0.2434,
+    0.2223,
+    0.1841
+   ]
+  },
+  {
+   "name": "rough_plaster_broken",
+   "rough": 0.856,
+   "albedo": [
+    0.3268,
+    0.217,
+    0.1048
+   ]
+  },
+  {
+   "name": "square_tiles_03",
+   "rough": 0.378,
+   "albedo": [
+    0.1598,
+    0.1215,
+    0.0941
+   ]
+  },
+  {
+   "name": "rectangular_facade_tiles_02",
+   "rough": 0.753,
+   "albedo": [
+    0.1568,
+    0.1209,
+    0.1003
+   ]
+  },
+  {
+   "name": "red_brick_03",
+   "rough": 0.532,
+   "albedo": [
+    0.1549,
+    0.0998,
+    0.0832
+   ]
+  },
+  {
+   "name": "broken_brick_wall",
+   "rough": 0.939,
+   "albedo": [
+    0.2289,
+    0.0726,
+    0.0285
+   ]
+  },
+  {
+   "name": "peeling_painted_wall",
+   "rough": 0.838,
+   "albedo": [
+    0.3057,
+    0.1506,
+    0.1092
+   ]
+  },
+  {
+   "name": "rusty_metal_04",
+   "rough": 0.703,
+   "albedo": [
+    0.1062,
+    0.0742,
+    0.0569
+   ]
+  },
+  {
+   "name": "painted_metal_shutter",
+   "rough": 0.633,
+   "albedo": [
+    0.2182,
+    0.2319,
+    0.2428
+   ]
+  },
+  {
+   "name": "rusted_shutter",
+   "rough": 0.839,
+   "albedo": [
+    0.0381,
+    0.0302,
+    0.0369
+   ]
+  },
+  {
+   "name": "painted_concrete",
+   "rough": 0.772,
+   "albedo": [
+    0.0815,
+    0.1555,
+    0.088
+   ]
+  },
+  {
+   "name": "damaged_concrete_floor",
+   "rough": 0.941,
+   "albedo": [
+    0.0667,
+    0.0454,
+    0.028
+   ]
+  },
+  {
+   "name": "old_linoleum_flooring_01",
+   "rough": 0.31,
+   "albedo": [
+    0.4392,
+    0.2353,
+    0.0863
+   ]
+  },
+  {
+   "name": "decrepit_wallpaper",
+   "rough": 0.927,
+   "albedo": [
+    0.1854,
+    0.1483,
+    0.1137
+   ]
+  }
+ ],
+ "ground": [
+  {
+   "name": "asphalt_02",
+   "rough": 0.77,
+   "albedo": [
+    0.1165,
+    0.1146,
+    0.1021
+   ]
+  },
+  {
+   "name": "concrete_pavers",
+   "rough": 0.89,
+   "albedo": [
+    0.1406,
+    0.1162,
+    0.0896
+   ]
+  },
+  {
+   "name": "concrete_debris",
+   "rough": 0.857,
+   "albedo": [
+    0.2915,
+    0.2419,
+    0.1918
+   ]
+  },
+  {
+   "name": "brown_mud_leaves_01",
+   "rough": 0.92,
+   "albedo": [
+    0.1415,
+    0.1028,
+    0.0384
+   ]
+  },
+  {
+   "name": "dry_decay_leaves",
+   "rough": 0.806,
+   "albedo": [
+    0.1738,
+    0.077,
+    0.0355
+   ]
+  },
+  {
+   "name": "rocky_trail",
+   "rough": 0.649,
+   "albedo": [
+    0.3012,
+    0.2252,
+    0.1525
+   ]
+  }
+ ]
+}
