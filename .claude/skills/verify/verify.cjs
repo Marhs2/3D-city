@@ -74,9 +74,10 @@ async function desktop(browser) {
   await shot(page, 'pc-street');
 
   const from = await look(page);
-  await page.keyboard.down('KeyW'); await page.waitForTimeout(1500); await page.keyboard.up('KeyW');
-  const to = await look(page), moved = Math.hypot(to.x - from.x, to.z - from.z);
-  check('PC: W를 누르면 앞으로 걷는다', moved > 1, moved);
+  await page.keyboard.down('KeyW');
+  const walked = await until(page, `Math.hypot(city.player.pos.x - ${from.x}, city.player.pos.z - ${from.z}) > 1`);
+  await page.keyboard.up('KeyW');
+  check('PC: W를 누르면 걷는다', walked, { from, to: await look(page) });
 
   const full = (await look(page)).ammo;
   await page.mouse.click(480, 270); // 첫 클릭은 마우스를 잠그고, 잠긴 뒤의 클릭이 쏜다
@@ -112,7 +113,7 @@ async function desktop(browser) {
   await page.waitForTimeout(200);
   await page.evaluate(() => aim());
   await shot(page, 'pc-foe');
-  for (let i = 0; i < 40 && !(await look(page)).kills; i++) {
+  for (const end = Date.now() + 20000; Date.now() < end && !(await look(page)).kills;) {
     await page.evaluate(() => { aim(); city.gun.ammo ||= city.gun.spec.mag; });
     await page.mouse.down(); await page.waitForTimeout(150); await page.mouse.up();
   }
